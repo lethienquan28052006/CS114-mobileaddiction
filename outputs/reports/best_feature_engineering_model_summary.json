@@ -1,0 +1,59 @@
+{
+    "best_fe_model_name": "Decision Tree",
+    "best_macro_f1": 0.2923679749147269,
+    "best_accuracy": 0.29333333333333333,
+    "best_weighted_f1": 0.291824019262187,
+    "training_time": 0.17621731758117676,
+    "top_10_features": [
+        {
+            "feature": "num__Monthly_Data_Usage_GB",
+            "importance": 0.03798232711568863
+        },
+        {
+            "feature": "num__Depression_Score",
+            "importance": 0.036693826713013404
+        },
+        {
+            "feature": "num__Income_USD",
+            "importance": 0.032191744462878306
+        },
+        {
+            "feature": "num__Online_Shopping_Hours",
+            "importance": 0.031080118268890247
+        },
+        {
+            "feature": "num__Tech_Savviness_Score",
+            "importance": 0.029131846875164586
+        },
+        {
+            "feature": "num__Mental_Health_Score",
+            "importance": 0.027983743215673675
+        },
+        {
+            "feature": "num__Messaging_Usage_Hours",
+            "importance": 0.026041501215633287
+        },
+        {
+            "feature": "num__Stress_Level",
+            "importance": 0.025214769570611528
+        },
+        {
+            "feature": "num__Push_Notifications_Per_Day",
+            "importance": 0.02383136602308028
+        },
+        {
+            "feature": "num__Work_Related_Usage_Hours",
+            "importance": 0.02370942451314655
+        }
+    ],
+    "class_names": [
+        "High",
+        "Low",
+        "Moderate",
+        "Severe"
+    ],
+    "target_column": "Self_Reported_Addiction_Level",
+    "engineered_feature_count": 40,
+    "test_size": 0.2,
+    "random_state": 42
+}

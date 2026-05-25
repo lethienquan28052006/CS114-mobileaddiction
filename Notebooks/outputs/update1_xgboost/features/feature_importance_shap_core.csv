@@ -1,0 +1,16 @@
+feature,importance,rank
+num__Mental_Health_Score,0.07015185,1
+num__Total_App_Usage_Hours,0.069345534,2
+num__Gaming_Usage_Hours,0.06854622,3
+num__Notifications_Per_Unlock,0.067410484,4
+num__Work_Usage_Ratio,0.06723238,5
+num__Sleep_Deficit,0.06702085,6
+num__Physical_Activity_Hours,0.066979885,7
+num__Phone_Usage_Years,0.06674002,8
+num__Anxiety_Score,0.06663545,9
+num__Streaming_Usage_Hours,0.065861925,10
+num__Online_Shopping_Hours,0.06541192,11
+num__ScreenTime_x_Stress,0.06496542,12
+num__Screen_Control_Gap,0.064831704,13
+num__ScreenTime_x_Depression,0.06455198,14
+num__Unlocks_Per_Hour,0.0643144,15

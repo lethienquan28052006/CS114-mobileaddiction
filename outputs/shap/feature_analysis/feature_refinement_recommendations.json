@@ -1,0 +1,42 @@
+{
+    "features_to_keep": [
+        "num__Anxiety_Score",
+        "num__Gaming_Usage_Hours",
+        "num__Mental_Health_Score",
+        "num__Notifications_Per_Unlock",
+        "num__Online_Shopping_Hours",
+        "num__Phone_Usage_Years",
+        "num__Physical_Activity_Hours",
+        "num__ScreenTime_x_Depression",
+        "num__ScreenTime_x_Stress",
+        "num__Screen_Control_Gap",
+        "num__Sleep_Deficit",
+        "num__Streaming_Usage_Hours",
+        "num__Total_App_Usage_Hours",
+        "num__Unlocks_Per_Hour",
+        "num__Work_Usage_Ratio"
+    ],
+    "features_to_remove": [
+        "cat__Country_China",
+        "cat__Country_India",
+        "cat__Country_Japan",
+        "cat__Country_Mexico",
+        "cat__Education_Level_Bachelor's",
+        "cat__Gender_Other",
+        "cat__Internet_Connection_Type_4G",
+        "cat__Occupation_Artist",
+        "cat__Occupation_Teacher",
+        "cat__Primary_Device_Brand_OnePlus",
+        "num__Early_Phone_Adoption",
+        "num__Has_Digital_Wellbeing_Tools"
+    ],
+    "features_to_combine": [
+        "Review top SHAP features manually and combine highly related behavioral intensity indicators."
+    ],
+    "new_feature_engineering_ideas": [
+        "High_Digital_Stimulation_Score = scaled unlocks + notifications + social media usage.",
+        "Mental_Digital_Overload_Score = Mental_Risk_Score * Daily_Screen_Time_Hours.",
+        "Behavior_Imbalance_Score = Non_Work_Usage_Hours / (Lifestyle_Balance_Score + EPS).",
+        "Night_Risk_Profile = Sleep_Deficit combined with Night_Mode and high screen time."
+    ]
+}

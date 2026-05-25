@@ -1,0 +1,92 @@
+FINAL SHAP SUMMARY REPORT
+================================================================================
+Model Macro F1: 0.2845
+Model Accuracy: 0.2850
+Selected feature count: 40
+
+Best / strongest features:
+- num__Work_Usage_Ratio
+- num__Mental_Health_Score
+- num__Gaming_Usage_Hours
+- num__Sleep_Deficit
+- num__ScreenTime_x_Stress
+- num__Total_App_Usage_Hours
+- num__Online_Shopping_Hours
+- num__Notifications_Per_Unlock
+- num__Streaming_Usage_Hours
+- num__Phone_Usage_Years
+
+Strongest behavioral signals:
+- num__Work_Usage_Ratio
+- num__Gaming_Usage_Hours
+- num__ScreenTime_x_Stress
+- num__Total_App_Usage_Hours
+- num__Notifications_Per_Unlock
+- num__Streaming_Usage_Hours
+- num__Phone_Usage_Years
+- num__ScreenTime_x_Depression
+- num__Screen_Control_Gap
+- num__Unlocks_Per_Hour
+
+Strongest mental-health signals:
+- num__Mental_Health_Score
+- num__ScreenTime_x_Stress
+- num__ScreenTime_x_Depression
+- num__Anxiety_Score
+- num__Mental_Risk_Score
+
+Noisy or suspicious features:
+- cat__Education_Level_Bachelor's
+- cat__Gender_Other
+- cat__Country_Mexico
+
+Most interpretable features:
+- num__Work_Usage_Ratio
+- num__Mental_Health_Score
+- num__Gaming_Usage_Hours
+- num__Sleep_Deficit
+- num__ScreenTime_x_Stress
+- num__Total_App_Usage_Hours
+- num__Online_Shopping_Hours
+- num__Notifications_Per_Unlock
+- num__Streaming_Usage_Hours
+- num__Phone_Usage_Years
+
+Model strengths:
+- Uses a compact selected feature set for easier interpretation.
+- SHAP identifies both global importance and sample-level decision drivers.
+- Behavioral intensity and mental-health signals are directly reportable.
+
+Model weaknesses:
+- SHAP analysis explains the trained model, not causal relationships.
+- Selected-feature CV is practical refinement CV, not strict nested CV.
+- One-hot categorical features may be less stable if category distribution shifts.
+
+Interaction insights:
+- num__Gaming_Usage_Hours x num__Mental_Health_Score: 0.008467
+- num__Gaming_Ratio x num__ScreenTime_x_Stress: 0.007298
+- num__Online_Shopping_Hours x num__Notifications_Per_Unlock: 0.007013
+- num__Gaming_Usage_Hours x num__Phone_Usage_Years: 0.006274
+- num__Mental_Health_Score x num__Unlocks_Per_Hour: 0.006168
+- num__Mental_Health_Score x num__Total_App_Usage_Hours: 0.006049
+- num__Messaging_Usage_Hours x num__Work_Usage_Ratio: 0.006038
+- num__Streaming_Usage_Hours x num__Mental_Health_Score: 0.005868
+- num__Gaming_Usage_Hours x num__Notifications_Per_Unlock: 0.005768
+- num__Gaming_Usage_Hours x num__ScreenTime_x_Stress: 0.005494
+
+Recommended refined feature set:
+- num__Anxiety_Score
+- num__Gaming_Usage_Hours
+- num__Mental_Health_Score
+- num__Notifications_Per_Unlock
+- num__Online_Shopping_Hours
+- num__Phone_Usage_Years
+- num__Physical_Activity_Hours
+- num__ScreenTime_x_Depression
+- num__ScreenTime_x_Stress
+- num__Screen_Control_Gap
+- num__Sleep_Deficit
+- num__Streaming_Usage_Hours
+- num__Total_App_Usage_Hours
+- num__Unlocks_Per_Hour
+- num__Work_Usage_Ratio

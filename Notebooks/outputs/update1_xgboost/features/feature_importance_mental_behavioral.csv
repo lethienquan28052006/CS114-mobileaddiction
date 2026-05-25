@@ -1,0 +1,10 @@
+feature,importance,rank
+num__Gaming_x_MentalHealth,0.11766422,1
+num__Mental_Health_Score,0.11358452,2
+num__Unlocks_x_MentalHealth,0.113304436,3
+num__Streaming_x_MentalHealth,0.11241267,4
+num__Mental_Risk_Score,0.10976256,5
+num__ScreenTime_x_Stress,0.10897471,6
+num__Anxiety_Score,0.10874401,7
+num__Mental_Digital_Overload,0.10808186,8
+num__ScreenTime_x_Depression,0.107471034,9

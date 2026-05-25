@@ -1,0 +1,4 @@
+feature,xgb_importance,xgb_rank,shap_importance,shap_rank,rank_difference,xgb_importance_pct_rank,shap_importance_pct_rank
+cat__Education_Level_Bachelor's,0.027049156,4,0.023659375,25,21,0.925,0.4
+cat__Gender_Other,0.027232423,3,0.014657752,30,27,0.95,0.275
+cat__Country_Mexico,0.027586754,2,0.007923344,36,34,0.975,0.125

@@ -1,0 +1,30 @@
+FINAL UPDATE1 XGBOOST SUMMARY
+================================================================================
+Best feature set: mental_behavioral
+Best Macro F1: 0.2774
+Best Accuracy: 0.2800
+Improved over SHAP model Macro F1=0.2845: False
+Composite feature delta versus SHAP core: -0.0074
+
+Consistently useful processed features from the best model:
+- num__Gaming_x_MentalHealth
+- num__Mental_Health_Score
+- num__Unlocks_x_MentalHealth
+- num__Streaming_x_MentalHealth
+- num__Mental_Risk_Score
+- num__ScreenTime_x_Stress
+- num__Anxiety_Score
+- num__Mental_Digital_Overload
+- num__ScreenTime_x_Depression
+
+Noisy features reviewed/removed in full_without_noisy:
+- Gaming_Ratio
+- Streaming_Ratio
+- Data_Usage_Per_Income
+- Entertainment_Usage_Hours
+
+Recommended next notebooks / work:
+- CatBoost with refined features.
+- Binary classification experiment, for example Low/Moderate vs High/Severe.
+- Ensemble of best baseline, CatBoost, and XGBoost variants.
+- Final report and Streamlit demo.

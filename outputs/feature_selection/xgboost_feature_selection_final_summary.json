@@ -1,0 +1,51 @@
+{
+    "full_xgboost_macro_f1": 0.24756616334194614,
+    "best_selected_xgboost_macro_f1": 0.2733090134965234,
+    "delta_improvement_vs_current_full": 0.02574285015457728,
+    "best_selection_strategy": "Top-30",
+    "number_of_selected_features": 30,
+    "top_10_selected_features": [
+        {
+            "feature": "cat__Relationship_Status_Married",
+            "importance": 0.03748002275824547
+        },
+        {
+            "feature": "cat__Country_India",
+            "importance": 0.03540654107928276
+        },
+        {
+            "feature": "cat__Occupation_Doctor",
+            "importance": 0.03507291153073311
+        },
+        {
+            "feature": "cat__Country_China",
+            "importance": 0.0347815565764904
+        },
+        {
+            "feature": "cat__Gender_Male",
+            "importance": 0.03474865481257439
+        },
+        {
+            "feature": "cat__Country_USA",
+            "importance": 0.03460222855210304
+        },
+        {
+            "feature": "num__Gaming_Usage_Hours",
+            "importance": 0.034422051161527634
+        },
+        {
+            "feature": "num__Gaming_Ratio",
+            "importance": 0.03436581417918205
+        },
+        {
+            "feature": "cat__Occupation_Artist",
+            "importance": 0.03432145342230797
+        },
+        {
+            "feature": "cat__Education_Level_Bachelor's",
+            "importance": 0.03429000824689865
+        }
+    ],
+    "best_selected_cv_macro_f1_mean": 0.2753280294658189,
+    "best_selected_cv_macro_f1_std": 0.006856195087476182
+}

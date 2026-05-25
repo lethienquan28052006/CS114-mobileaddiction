@@ -1,0 +1,20 @@
+BEST UPDATE1 FEATURE SET SUMMARY
+================================================================================
+Best feature set: mental_behavioral
+Macro F1: 0.2774
+Accuracy: 0.2800
+Weighted F1: 0.2780
+Balanced accuracy: 0.2793
+Raw features: 9
+Processed features: 9
+
+Top 20 processed feature importance:
+- num__Gaming_x_MentalHealth: 0.117664
+- num__Mental_Health_Score: 0.113585
+- num__Unlocks_x_MentalHealth: 0.113304
+- num__Streaming_x_MentalHealth: 0.112413
+- num__Mental_Risk_Score: 0.109763
+- num__ScreenTime_x_Stress: 0.108975
+- num__Anxiety_Score: 0.108744
+- num__Mental_Digital_Overload: 0.108082
+- num__ScreenTime_x_Depression: 0.107471

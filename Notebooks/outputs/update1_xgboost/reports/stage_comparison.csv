@@ -1,0 +1,6 @@
+model_stage,macro_f1,accuracy,notes
+02_baseline_best,0.2886,,Best baseline model
+05_shap_selected_40,0.2845,0.285,SHAP selected 40-feature model
+04_xgboost_selected_top20,0.284,0.285,Previous selected-feature XGBoost
+06_update1_best,0.27739453218468396,0.28,Update1 refined feature set: mental_behavioral
+06_update1_tuned,0.2610792824074074,0.26666666666666666,Optional tuned XGBoost
